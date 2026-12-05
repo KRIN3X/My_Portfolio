@@ -9,7 +9,7 @@
 const EN = {
   "meta.title": "Christian Van Natali — Full Stack Software Developer",
   "meta.description":
-    "Christian Van Natali — Full Stack Software Developer in Milan. Laravel, Java, JavaScript. EIPASS EPIQ / Accredia-accredited. Full-stack web & game systems.",
+    "Christian Van Natali — Full Stack Software Developer in Milan. Laravel, Java, JavaScript, plus hands-on enterprise infrastructure: Veeam backup, Dell storage, VMware. EIPASS EPIQ / Accredia-accredited.",
 
   "nav.skip": "Skip to content",
   "nav.about": "About",
@@ -25,7 +25,9 @@ const EN = {
   "hero.cta.contact": "Get in touch",
 
   "hero.currently.label": "@currently",
-  "hero.currently.line1": "Pocket Metropolis (Godot mobile sim) — in progress",
+  "hero.currently.line1":
+    "System Administration Intern @ Eurcon S.r.l. — enterprise backup & storage",
+  "hero.currently.line2": "Pocket Metropolis (Godot mobile sim) — in progress",
 
   "about.title": "About",
   "about.body1":
@@ -33,14 +35,18 @@ const EN = {
   "about.body2":
     "Recent work includes a team-built Laravel e-commerce app (Presto.it) applying MVC and role-based access, alongside Godot projects exploring modular systems, probability-driven mechanics, and peer-to-peer multiplayer over WebRTC. I care about clear architecture, maintainable code, and shipping features that behave predictably under real conditions.",
   "about.body3":
+    "I'm currently a System Administration Intern at Eurcon S.r.l., working on the infrastructure side: monitoring and troubleshooting customer Veeam backup environments, handling incidents through the service desk, and installing Dell enterprise storage (PowerProtect Data Domain, PowerScale, PowerStore) in customer data centers. Seeing how production systems fail and get recovered shapes how I build software: with logging, failure modes, and recoverability in mind.",
+  "about.body4":
     "I'm exploring AI-assisted development through structured, secure, and reliability-focused workflows — using AI for planning, debugging, and prototyping while keeping engineering decisions my own.",
   "about.facts.based": "Based in",
+  "about.facts.current": "Currently",
+  "about.facts.eurcon": "SysAdmin Intern · Eurcon S.r.l.",
   "about.facts.training": "Training",
   "about.facts.hackademy": "Hackademy+ · Aulab",
   "about.facts.education": "Education",
   "about.facts.unicam": "Informatics · Unicam (2021–2024)",
   "about.facts.focus": "Focus",
-  "about.facts.stack": "Full-stack web · Game dev",
+  "about.facts.stack": "Full-stack web · Infrastructure · Game dev",
   "about.facts.languages": "Languages",
   "about.facts.availability": "Status",
   "about.facts.openToWork": "Open to opportunities",
@@ -67,6 +73,8 @@ const EN = {
   "skills.group.backend": "Backend",
   "skills.group.frontend": "Frontend",
   "skills.group.gamedev": "Game development",
+  "skills.group.infrastructure": "Backup & enterprise storage",
+  "skills.group.systems": "Virtualization & operating systems",
   "skills.group.methodologies": "Methodologies",
   "skills.group.tools": "Tools & workflow",
 
@@ -131,6 +139,19 @@ const EN = {
 
   "experience.title": "Experience & education",
 
+  "timeline.eurcon.role": "System Administration Intern",
+  "timeline.eurcon.org": "Eurcon S.r.l.",
+  "timeline.eurcon.meta":
+    "Enterprise IT infrastructure & data protection — backup administration, incident management, on-site storage deployment",
+  "timeline.eurcon.point1":
+    "Daily monitoring of customer Veeam Backup & Replication environments: reviewing job reports, investigating failures through logs and error details, resolving routine incidents and escalating complex ones to senior engineers.",
+  "timeline.eurcon.point2":
+    "Service desk tickets on WIIT: troubleshooting infrastructure issues by severity and keeping clients and senior staff informed through resolution.",
+  "timeline.eurcon.point3":
+    "Periodic technical reports to customers on the health and reliability of their backup infrastructure.",
+  "timeline.eurcon.point4":
+    "Over a month of field deployment across customer sites in Emilia-Romagna: rack mounting, cabling, and initial configuration of Dell PowerProtect Data Domain (with expansion enclosures), PowerScale, and PowerStore.",
+
   "timeline.hackademy.role": "Full-Stack Web Developer Bootcamp",
   "timeline.hackademy.org": "Aulab — Hackademy+",
   "timeline.hackademy.meta":
@@ -149,6 +170,7 @@ const EN = {
     "C# Windows Forms · CSV duplicate detection · process efficiency wins",
 
   "timeline.present": "Present",
+  "timeline.current": "Current",
 
   "contact.title": "Contact",
   "contact.lede": "The fastest way to reach me is email or LinkedIn.",
@@ -173,7 +195,7 @@ const EN = {
 const IT = {
   "meta.title": "Christian Van Natali — Full Stack Software Developer",
   "meta.description":
-    "Christian Van Natali — Full Stack Software Developer a Milano. Laravel, Java, JavaScript. Certificato EIPASS EPIQ (accreditato Accredia). Sistemi web e di gioco full-stack.",
+    "Christian Van Natali — Full Stack Software Developer a Milano. Laravel, Java, JavaScript, con esperienza pratica in infrastrutture enterprise: backup Veeam, storage Dell, VMware. Certificato EIPASS EPIQ (accreditato Accredia).",
 
   "nav.skip": "Vai al contenuto",
   "nav.about": "Chi sono",
@@ -190,6 +212,8 @@ const IT = {
 
   "hero.currently.label": "@currently",
   "hero.currently.line1":
+    "Stagista System Administration @ Eurcon S.r.l. — backup e storage enterprise",
+  "hero.currently.line2":
     "Pocket Metropolis (sim mobile in Godot) — in corso",
 
   "about.title": "Chi sono",
@@ -198,14 +222,18 @@ const IT = {
   "about.body2":
     "Tra i lavori recenti un'app Laravel di e-commerce sviluppata in team (Presto.it) con MVC e accessi basati su ruoli, insieme a progetti Godot che esplorano sistemi modulari, meccaniche probabilistiche e multiplayer peer-to-peer via WebRTC. Punto a un'architettura chiara, codice manutenibile e funzionalità che si comportano in modo prevedibile in condizioni reali.",
   "about.body3":
+    "Attualmente sono stagista in System Administration presso Eurcon S.r.l., sul versante infrastrutturale: monitoraggio e troubleshooting degli ambienti di backup Veeam dei clienti, gestione degli incidenti tramite service desk e installazione di storage enterprise Dell (PowerProtect Data Domain, PowerScale, PowerStore) nei data center dei clienti. Vedere come i sistemi in produzione si guastano e vengono ripristinati influenza il modo in cui scrivo software: con attenzione a logging, casi di errore e ripristinabilità.",
+  "about.body4":
     "Sto esplorando lo sviluppo assistito dall'IA con flussi strutturati, sicuri e orientati all'affidabilità — usando l'IA per pianificazione, debugging e prototipazione, mantenendo mie le decisioni ingegneristiche.",
   "about.facts.based": "Sede",
+  "about.facts.current": "Attualmente",
+  "about.facts.eurcon": "Stagista SysAdmin · Eurcon S.r.l.",
   "about.facts.training": "Formazione",
   "about.facts.hackademy": "Hackademy+ · Aulab",
   "about.facts.education": "Istruzione",
   "about.facts.unicam": "Informatica · Unicam (2021–2024)",
   "about.facts.focus": "Focus",
-  "about.facts.stack": "Web full-stack · Game dev",
+  "about.facts.stack": "Web full-stack · Infrastruttura · Game dev",
   "about.facts.languages": "Lingue",
   "about.facts.availability": "Stato",
   "about.facts.openToWork": "Aperto a nuove opportunità",
@@ -232,6 +260,8 @@ const IT = {
   "skills.group.backend": "Backend",
   "skills.group.frontend": "Frontend",
   "skills.group.gamedev": "Sviluppo giochi",
+  "skills.group.infrastructure": "Backup e storage enterprise",
+  "skills.group.systems": "Virtualizzazione e sistemi operativi",
   "skills.group.methodologies": "Metodologie",
   "skills.group.tools": "Strumenti & workflow",
 
@@ -296,6 +326,19 @@ const IT = {
 
   "experience.title": "Esperienze e formazione",
 
+  "timeline.eurcon.role": "Stagista System Administration",
+  "timeline.eurcon.org": "Eurcon S.r.l.",
+  "timeline.eurcon.meta":
+    "Infrastrutture IT enterprise e protezione dei dati — amministrazione backup, gestione incidenti, installazione storage on-site",
+  "timeline.eurcon.point1":
+    "Monitoraggio quotidiano degli ambienti Veeam Backup & Replication dei clienti: analisi dei report dei job, indagine sui fallimenti tramite log e dettagli degli errori, risoluzione degli incidenti di routine ed escalation dei casi complessi ai senior engineer.",
+  "timeline.eurcon.point2":
+    "Ticket di service desk su WIIT: troubleshooting dei problemi infrastrutturali in base alla gravità, mantenendo informati clienti e personale senior fino alla risoluzione.",
+  "timeline.eurcon.point3":
+    "Report tecnici periodici ai clienti sullo stato e l'affidabilità della loro infrastruttura di backup.",
+  "timeline.eurcon.point4":
+    "Oltre un mese di installazioni presso clienti in Emilia-Romagna: montaggio a rack, cablaggio e configurazione iniziale di Dell PowerProtect Data Domain (con expansion enclosure), PowerScale e PowerStore.",
+
   "timeline.hackademy.role": "Bootcamp Full-Stack Web Developer",
   "timeline.hackademy.org": "Aulab — Hackademy+",
   "timeline.hackademy.meta":
@@ -314,6 +357,7 @@ const IT = {
     "C# Windows Forms · rilevamento duplicati CSV · efficienza di processo",
 
   "timeline.present": "Oggi",
+  "timeline.current": "In corso",
 
   "contact.title": "Contatti",
   "contact.lede": "Il modo più veloce per contattarmi è email o LinkedIn.",

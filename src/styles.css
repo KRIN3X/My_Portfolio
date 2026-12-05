@@ -849,15 +849,64 @@ p { margin: 0; }
   padding-bottom: 14px;
 }
 
+.timeline__item--current .timeline__when {
+  color: var(--ide-accent);
+}
+
+.timeline__badge {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 1px 7px;
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  vertical-align: 1px;
+  color: var(--ide-accent);
+  border: 1px solid color-mix(in oklab, var(--ide-accent) 60%, transparent);
+  border-radius: 3px;
+}
+
+.timeline__points {
+  display: grid;
+  gap: 6px;
+  margin: 10px 0 0;
+  max-width: 78ch;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ide-fg-2);
+}
+.timeline__points li {
+  position: relative;
+  padding-left: 18px;
+}
+.timeline__points li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: var(--ide-accent);
+  font-family: var(--font-mono);
+}
+
+.timeline__stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
 @media (min-width: 720px) {
   .timeline__item {
     grid-template-columns: 200px 1fr;
     column-gap: 16px;
   }
   .timeline__when { grid-row: 1 / span 3; }
-  .timeline__role { grid-column: 2; }
-  .timeline__org  { grid-column: 2; }
-  .timeline__meta { grid-column: 2; }
+  .timeline__role,
+  .timeline__org,
+  .timeline__meta,
+  .timeline__points,
+  .timeline__stack { grid-column: 2; }
 }
 
 /* ---------- Buttons ---------- */
@@ -1138,6 +1187,7 @@ p { margin: 0; }
 .code--hero.code--hero-ready .code__line--hero:nth-child(13) { animation-delay: 0.65s; }
 .code--hero.code--hero-ready .code__line--hero:nth-child(14) { animation-delay: 0.7s; }
 .code--hero.code--hero-ready .code__line--hero:nth-child(15) { animation-delay: 0.75s; }
+.code--hero.code--hero-ready .code__line--hero:nth-child(16) { animation-delay: 0.8s; }
 
 /* Skills: staggered JSON lines */
 #skills-code:not(.skills--revealed) .code__line--stagger {

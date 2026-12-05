@@ -441,9 +441,20 @@ function renderTimeline() {
           )
         : el("span", { "data-i18n": orgKey }, [t(orgKey)]);
 
+      const roleChildren = [
+        el("span", { "data-i18n": roleKey }, [t(roleKey)]),
+      ];
+      if (entry.current) {
+        roleChildren.push(
+          el("span", { class: "timeline__badge", "data-i18n": "timeline.current" }, [
+            t("timeline.current"),
+          ]),
+        );
+      }
+
       const children = [
         el("span", { class: "timeline__when" }, [when]),
-        el("p", { class: "timeline__role", "data-i18n": roleKey }, [t(roleKey)]),
+        el("p", { class: "timeline__role" }, roleChildren),
         el("p", { class: "timeline__org" }, [orgNode]),
       ];
 
@@ -454,7 +465,32 @@ function renderTimeline() {
         );
       }
 
-      return el("li", { class: "timeline__item" }, children);
+      const points = [];
+      for (let i = 1; ; i += 1) {
+        const k = `timeline.${entry.id}.point${i}`;
+        const text = t(k);
+        if (text === k) break;
+        points.push(el("li", { "data-i18n": k }, [text]));
+      }
+      if (points.length > 0) {
+        children.push(el("ul", { class: "timeline__points" }, points));
+      }
+
+      if (entry.stack?.length) {
+        children.push(
+          el(
+            "div",
+            { class: "timeline__stack" },
+            entry.stack.map((tech) => el("span", { class: "chip" }, [tech])),
+          ),
+        );
+      }
+
+      return el(
+        "li",
+        { class: "timeline__item" + (entry.current ? " timeline__item--current" : "") },
+        children,
+      );
     }),
   );
 }

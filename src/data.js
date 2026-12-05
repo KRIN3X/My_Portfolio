@@ -6,7 +6,10 @@
  *
  * Project shape: { id, status, year, stack, links?, featured }
  * SkillGroup:    { id, items }
- * TimelineEntry: { id, start, end, url? }
+ * TimelineEntry: { id, start, end, url?, current?, stack? }
+ *   - current: renders an "active" badge next to the role
+ *   - stack:   renders tech chips under the entry
+ *   - bullet points come from i18n keys `timeline.<id>.point1..N`
  */
 
 export const PROJECTS = [
@@ -51,16 +54,44 @@ export const SKILL_GROUPS = [
     items: ["Godot", "Unity"],
   },
   {
+    id: "infrastructure",
+    items: [
+      "Veeam Backup & Replication",
+      "Dell PowerProtect Data Domain",
+      "Dell PowerScale",
+      "Dell PowerStore",
+    ],
+  },
+  {
+    id: "systems",
+    items: ["VMware vSphere", "vCenter", "vSAN", "Windows Server", "Debian Linux"],
+  },
+  {
     id: "methodologies",
-    items: ["Agile", "Scrum", "OOP", "MVC", "Responsive Design"],
+    items: ["Agile", "Scrum", "OOP", "MVC", "Responsive Design", "Incident management"],
   },
   {
     id: "tools",
-    items: ["Git", "Cursor", "Visual Studio Code", "Eclipse", "Miro"],
+    items: ["Git", "Cursor", "Visual Studio Code", "Eclipse", "Miro", "WIIT Service Desk"],
   },
 ];
 
 export const TIMELINE = [
+  {
+    id: "eurcon",
+    start: "2026-09",
+    end: "2027-03",
+    current: true,
+    stack: [
+      "Veeam B&R",
+      "Dell Data Domain",
+      "PowerScale",
+      "PowerStore",
+      "VMware vSphere",
+      "Windows Server",
+      "Debian",
+    ],
+  },
   {
     id: "hackademy",
     start: "2026-02",
