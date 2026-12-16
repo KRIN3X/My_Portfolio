@@ -57,6 +57,7 @@ export const SKILL_GROUPS = [
     id: "infrastructure",
     items: [
       "Veeam Backup & Replication",
+      "ExaGrid Tiered Backup Storage",
       "Dell PowerProtect Data Domain",
       "Dell PowerScale",
       "Dell PowerStore",

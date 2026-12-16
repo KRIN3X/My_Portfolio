@@ -68,6 +68,13 @@ const EN = {
   "about.certificate.epiq.linkTitle":
     "Verify EIPASS EPIQ credential on didasko.eipass.com (new tab)",
 
+  "about.certificate.exagrid.caption":
+    "ExaGrid — Certified Solutions Architect · Dec 2026",
+  "about.certificate.exagrid.imageAlt":
+    "ExaGrid Certified Solutions Architect certificate of completion awarded to Christian van Natali, December 16, 2026",
+  "about.certificate.exagrid.linkTitle": "Open ExaGrid certificate PDF (new tab)",
+  "about.certificate.exagrid.view": "View certificate (PDF)",
+
   "skills.title": "Skills",
   "skills.group.languages": "Languages",
   "skills.group.backend": "Backend",
@@ -254,6 +261,13 @@ const IT = {
   "about.certificate.epiq.credentialId": "ID credenziale",
   "about.certificate.epiq.linkTitle":
     "Verifica credenziale EIPASS EPIQ su didasko.eipass.com (nuova scheda)",
+
+  "about.certificate.exagrid.caption":
+    "ExaGrid — Certified Solutions Architect · dic 2026",
+  "about.certificate.exagrid.imageAlt":
+    "Certificato di completamento ExaGrid Certified Solutions Architect rilasciato a Christian van Natali, 16 dicembre 2026",
+  "about.certificate.exagrid.linkTitle": "Apri il PDF del certificato ExaGrid (nuova scheda)",
+  "about.certificate.exagrid.view": "Vedi certificato (PDF)",
 
   "skills.title": "Competenze",
   "skills.group.languages": "Linguaggi",
